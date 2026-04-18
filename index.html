@@ -1,368 +1,430 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yi-Chia Chang — ML Engineer & Researcher. PhD candidate at UIUC specializing in geospatial AI and foundation models. Open to MLE & SWE roles.">
+  <title>Yi-Chia Chang</title>
+  <link rel="icon" href="/favicon.ico">
 
-<html lang="en-us"><head>
-	<meta name="generator" content="Hugo 0.88.1" />
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-        integrity="sha256-4+XzXVhsDmqanXGHaHvgh1gMQKX40OUvDEBTu8JcmNs=" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
-        integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo&family=Noto+Serif+JP&family=Cormorant+Garamond&family=Libre+Baskerville&family=Source+Serif+Pro&family=Crimson+Text&family=Inter&family=Crimson+Pro&family=Literata&family=Ubuntu+Mono&family=Inter&family=Roboto">
-    <link rel="stylesheet" type="text/css" href="/css/style.css">
-    <title>Yi-Chia Chang</title>
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
-</head><body class="container d-flex flex-column min-vh-100">
+  <!-- Styles -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
 
-<div class="row w-100">
-    <div class="col w-100">
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header id="site-header">
+  <div class="container nav-inner">
+    <a href="/" class="logo">Yi-Chia Chang</a>
+    <nav class="nav-links">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#skills">Skills</a>
+      <!-- Uncomment when you add cv.pdf to the folder:
+      <a href="cv.pdf" class="nav-resume" target="_blank">Resume ↗</a>
+      -->
+    </nav>
+  </div>
+</header>
 
-<div class="about row w-100">
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="about">
+  <div class="container">
+    <div class="hero-layout">
 
-<div class="row w-100 justify-content-center">
-    <img class="rounded-circle  " src="images/profile.png" alt="profile_picture" id="profile_picture" />
-</div>
+      <div class="hero-content">
+        <!-- <div class="open-badge">
+          <span class="green-dot"></span>
+          Open to MLE &amp; SWE roles
+        </div> -->
 
-<div class=" row w-100 justify-content-center main_color" id="full_name">
-    Yi-Chia Chang
-</div>
+        <h1>Yi-Chia Chang</h1>
+        <p class="hero-subtitle">ML Engineer &amp; Researcher</p>
 
-<div class="affiliations row w-100 justify-content-center">
-    <div class="row w-100 justify-content-center">
-        <div class="row w-100 justify-content-center" id="title-name">
-            <span class="main_color" id="title">
-                PhD Candidate. University of Illinois Urbana-Champaign
-            </span>
-        </div>
-        <div class="row w-100 justify-content-center text-muted" id="email">
-            yichia3 [at] illinois [dot] edu
-        </div>
-
-    </div>
-</div>
-
-
-
-<div class="socials row w-100  justify-content-center">
-    <div class="row w-100 justify-content-center">
-        <a class="main_color" rel="me" href='https://scholar.google.com/citations?user=nOtQ_JwAAAAJ&hl=en' target="_blank">
-            <i class="ai ai-2x ai-google-scholar academic_icons_customize"></i>
-        </a>
-        <a class="main_color" rel="me" href='https://github.com/yichiac' target="_blank">
-            <i data-feather="github"></i>
-        </a>
-        <a class="main_color" rel="me" href='https://x.com/yichiac3' target="_blank">
-            <i data-feather="twitter"></i>
-        </a>
-        <a class="main_color" rel="me" href='https://linkedin.com/in/yichiac' target="_blank">
-            <i data-feather="linkedin"></i>
-        </a>
-        <!-- <a class="main_color" href='cv.pdf' target="_blank">
-            <i class="ai ai-2x ai-cv academic_icons_customize"></i>
-        </a> -->
-
-    </div>
-</div>
-
-<div class="introduction row w-100 text-justify">
-    <div class="col w-100">
-        <p>
-            I'm a PhD candidate at the <a href="https://illinois.edu">University of Illinois Urbana-Champaign</a>, where my research focuses on machine learning and remote sensing for food security.
-            I am fortunate to be advised by <a href="https://arindam.cs.illinois.edu/">Arindam Banerjee</a> and <a href="https://cee.illinois.edu/directory/profile/xmcai">Ximing Cai</a>.
-            At UIUC, I worked closely with <a href="https://github.com/adamjstewart">Adam J. Stewart</a> on <a href="https://github.com/microsoft/torchgeo">TorchGeo</a>. I have worked with amazing collaborators
-            from <a href="https://allenai.org/">Allen Institue for AI</a> and <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/">Microsoft AI For Good Lab</a>.
-        </p>
-         <p>
-            I obtained my B.S. and M.S. at <a href="https://www.ntu.edu.tw/english/">National Taiwan University</a>,
-            where I worked on remote sensing and machine learning coupled with flood simulation to assess the impacts of extreme events caused by climate change with <a href="https://scholars.lib.ntu.edu.tw/entities/person/f3a52065-d990-4ad5-9340-fde467bc5578">Ching-Pin Tung (NTU)</a>
-            and <a href="http://wci.t.u-tokyo.ac.jp/kawasaki/en/index.html">Akiyuki Kawasaki (UTokyo)</a>.
+        <p class="hero-bio">
+          PhD candidate at <a href="https://illinois.edu" target="_blank">UIUC</a> working on
+          Machine Learning and Earth Observation. Active contributor to
+          <a href="https://github.com/microsoft/torchgeo" target="_blank">TorchGeo</a>
+          <span class="star-count">★ 4k</span>, a PyTorch library for geospatial ML.
+          Collaborated with <a href="https://allenai.org/" target="_blank">Allen Institute for AI</a>
+          and <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/" target="_blank">Microsoft AI for Good Lab</a>.
+          Advised by <a href="https://arindam.cs.illinois.edu/" target="_blank">Arindam Banerjee</a>
+          and <a href="https://cee.illinois.edu/directory/profile/xmcai" target="_blank">Ximing Cai</a>.
         </p>
 
-        <!-- raw HTML omitted -->
-        <p><strong>Interests</strong>: remote sensing, machine learning, food security, flooding, water resources management</p>
-</div>
+        <div class="hero-icons">
+          <a href="https://scholar.google.com/citations?user=nOtQ_JwAAAAJ&hl=en" target="_blank" title="Google Scholar">
+            <i class="ai ai-google-scholar"></i>
+          </a>
+          <a href="https://github.com/yichiac" target="_blank" title="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          </a>
+          <a href="https://linkedin.com/in/yichiac" target="_blank" title="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+          <a href="https://x.com/yichiac3" target="_blank" title="X / Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+        </div>
 
-</div>
+        <div class="hero-ctas">
+          <!-- Uncomment when you add cv.pdf:
+          <a href="cv.pdf" target="_blank" class="btn btn-primary">View Resume</a>
+          -->
+          <a href="mailto:yichia3@illinois.edu" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <img src="images/profile.png" alt="Yi-Chia Chang" class="hero-photo">
+      </div>
+
+    </div><!-- end hero-layout -->
+  </div>
+</section>
+
+<!-- ============================================================
+     EXPERIENCE
+     ============================================================ -->
+<section id="experience">
+  <div class="container">
+    <h2 class="section-title">Experience</h2>
+    <div class="timeline">
+
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <div>
+            <span class="timeline-company">University of Illinois Urbana-Champaign</span>
+            <span class="timeline-role">PhD Researcher · Machine Learning &amp; Earth Observation</span>
+          </div>
+          <span class="timeline-date">Aug 2021 – Present</span>
+        </div>
+        <ul class="timeline-desc">
+          <li>Collaborated with <strong>Allen Institute for AI </strong>on developing transfer learning experiments for global crop type mapping; benchmarked generalization across 6 countries by fine-tuning geospatial foundation models (IGARSS 2025).</li>
+          <li>Active contributor to <a href="https://github.com/microsoft/torchgeo" target="_blank">TorchGeo</a> (4k ★), a PyTorch geospatial ML library with datasets, samplers, and pre-trained models used by NASA, USGS, and ESA-backed researchers.</li>
+          <li>Collaborated with <strong>Microsoft AI for Good Lab</strong> on SSL4EO-L (NeurIPS 2023).</li>
+          <li>Built ML pipelines on SLURM-based HPC clusters; managed large-scale satellite imagery datasets (TB-scale) using Xarray and rasterio.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">JAX</span>
+          <span class="tag">Foundation Models</span>
+          <span class="tag">HuggingFace</span>
+          <span class="tag">Geospatial ML</span>
+          <span class="tag">SLURM</span>
+          <span class="tag">HPC</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <div>
+            <span class="timeline-company">National Taiwan University</span>
+            <span class="timeline-role">M.S. Research Assistant · Remote Sensing &amp; ML for Climate</span>
+          </div>
+          <span class="timeline-date">2018 – 2021</span>
+        </div>
+        <ul class="timeline-desc">
+          <li>Applied deep learning and remote sensing to flood simulation, assessing climate change impacts on extreme events in a river basin.</li>
+          <li>Collaborated with the University of Tokyo to investigate using deep learning models for downscaling GCM data.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">Remote Sensing</span>
+          <span class="tag">Deep Learning</span>
+          <span class="tag">GIS</span>
+        </div>
+      </div>
+
+    </div><!-- end timeline -->
+  </div>
+</section>
+
+<!-- ============================================================
+     SKILLS
+     ============================================================ -->
+<section id="skills">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+
+      <div class="skill-category">
+        <h3>Languages</h3>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">R</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Bash</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>ML &amp; Deep Learning</h3>
+        <div class="tag-row">
+          <span class="tag">PyTorch</span>
+          <span class="tag">JAX</span>
+          <span class="tag">HuggingFace</span>
+          <span class="tag">Lightning</span>
+          <span class="tag">scikit-learn</span>
+          <span class="tag">Transformers</span>
+          <span class="tag">Self-Supervised Learning</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Geospatial</h3>
+        <div class="tag-row">
+          <span class="tag">TorchGeo</span>
+          <span class="tag">GDAL</span>
+          <span class="tag">rasterio</span>
+          <span class="tag">GeoPandas</span>
+          <span class="tag">Xarray</span>
+          <span class="tag">QGIS</span>
+          <span class="tag">Satellite Imagery</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>MLOps &amp; Infra</h3>
+        <div class="tag-row">
+          <span class="tag">WandB</span>
+          <span class="tag">Docker</span>
+          <span class="tag">SLURM / HPC</span>
+          <span class="tag">Git</span>
+          <span class="tag">Linux</span>
+          <span class="tag">AWS</span>
+          <span class="tag">DDP / Distributed Training</span>
+        </div>
+      </div>
+
     </div>
-        <div class="about row w-100">
+  </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS
+     ============================================================ -->
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-title-row">
+            <a href="https://github.com/microsoft/torchgeo" target="_blank" class="project-name">TorchGeo</a>
+            <span class="project-stars">★ 4k</span>
+          </div>
+          <div class="project-org">Microsoft &amp; UIUC · Core Contributor</div>
         </div>
+        <p class="project-desc">
+          PyTorch library for geospatial ML providing datasets, samplers, transforms, and pre-trained models
+          for satellite imagery. Widely used in academic and industry Earth observation research.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">Geospatial</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/microsoft/torchgeo" target="_blank">GitHub ↗</a>
+          <a href="https://torchgeo.readthedocs.io/" target="_blank">Docs ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-title-row">
+            <a href="https://github.com/yichiac/crop-type-transfer-learning" target="_blank" class="project-name">Global Crop Type Mapping</a>
+            <span class="project-badge">IGARSS 2025</span>
+          </div>
+          <div class="project-org">UIUC · Allen AI</div>
+        </div>
+        <p class="project-desc">
+          Benchmarked foundation model generalizability for crop type mapping across 35+ countries.
+          Released harmonized dataset on HuggingFace for reproducible geospatial ML research.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">TorchGeo</span>
+          <span class="tag">Transfer Learning</span>
+          <span class="tag">Fine-tuning</span>
+          <span class="tag">Foundation Models</span>
+          <span class="tag">HuggingFace</span>
+        </div>
+        <div class="project-links">
+          <a href="https://ieeexplore.ieee.org/document/11242260" target="_blank">Paper ↗</a>
+          <a href="https://github.com/yichiac/crop-type-transfer-learning" target="_blank">GitHub ↗</a>
+          <a href="https://huggingface.co/datasets/torchgeo/harmonized_global_crops" target="_blank">Dataset ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-title-row">
+            <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/bbf7ee04e2aefec136ecf60e346c2e61-Abstract-Datasets_and_Benchmarks.html" target="_blank" class="project-name">SSL4EO-L</a>
+            <span class="project-badge">NeurIPS 2023</span>
+          </div>
+          <div class="project-org">Microsoft AI for Good Lab · UIUC</div>
+        </div>
+        <p class="project-desc">
+          Datasets and foundation models for Landsat imagery. A large-scale self-supervised learning benchmark
+          with 2.5M+ multi-spectral patches for Earth observation pre-training.
+        </p>
+        <div class="tag-row">
+          <span class="tag">PyTorch</span>
+          <span class="tag">Self-Supervised Learning</span>
+          <span class="tag">Remote Sensing</span>
+        </div>
+        <div class="project-links">
+          <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/bbf7ee04e2aefec136ecf60e346c2e61-Abstract-Datasets_and_Benchmarks.html" target="_blank">Paper ↗</a>
+          <a href="https://huggingface.co/datasets/torchgeo/ssl4eo_l/tree/main" target="_blank">Dataset ↗</a>
+          <a href="https://github.com/torchgeo/ssl4eo-l" target="_blank">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-title-row">
+            <a href="https://github.com/yichiac/olmoearth_pretrain" target="_blank" class="project-name">Brazil Crop Yield Prediction</a>
+            <span class="project-badge">WIP</span>
+          </div>
+          <div class="project-org">UIUC</div>
+        </div>
+        <p class="project-desc">
+          Multimodal spatiotemporal forecasting model for crop yield prediction in Brazil using pre-trained models.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">Foundation Models</span>
+          <span class="tag">AlphaEarth</span>
+          <span class="tag">OlmoEarth</span>
+          <span class="tag">Time-series prediction</span>
+        </div>
+        <!-- <div class="project-links">
+          <a href="https://github.com/yichiac/" target="_blank">GitHub ↗</a>
+        </div> -->
+      </div>
+
+    </div><!-- end projects-grid -->
+  </div>
+</section>
+
+<!-- ============================================================
+     PUBLICATIONS
+     ============================================================ -->
+<section id="publications">
+  <div class="container">
+    <h2 class="section-title">Publications</h2>
+    <div class="pub-list">
+
+      <div class="pub-item">
+        <div class="pub-meta">
+          <span class="pub-venue">Environmental Research Letters · 2025</span>
+        </div>
+        <p class="pub-title">The consequences of trade for agricultural water use: evidence from subnational trade flows</p>
+        <p class="pub-authors">Hari Dave, Anav Vora, <strong>Yi-Chia Chang</strong>, Megan Konar, Ximing Cai</p>
+        <div class="pub-links">
+          <a href="https://iopscience.iop.org/article/10.1088/1748-9326/ae00df" target="_blank">[paper]</a>
+          <a href="https://github.com/yichiac/trade-ag-water" target="_blank">[code]</a>
+          <a href="https://zenodo.org/records/16232553" target="_blank">[dataset]</a>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-meta">
+          <span class="pub-venue">IEEE IGARSS · 2025</span>
+        </div>
+        <p class="pub-title">On the Generalizability of Foundation Models for Crop Type Mapping</p>
+        <p class="pub-authors"><strong>Yi-Chia Chang</strong>, Adam J. Stewart, Favyen Bastani, Piper Wolters, Shreya Kannan, George R. Huber, Jingtong Wang, Arindam Banerjee</p>
+        <div class="pub-links">
+          <a href="https://ieeexplore.ieee.org/document/11242260" target="_blank">[paper]</a>
+          <a href="https://github.com/yichiac/crop-type-transfer-learning" target="_blank">[code]</a>
+          <a href="https://huggingface.co/datasets/torchgeo/harmonized_global_crops" target="_blank">[dataset]</a>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-meta">
+          <span class="pub-venue">NeurIPS Datasets &amp; Benchmarks Track · 2023</span>
+        </div>
+        <p class="pub-title">SSL4EO-L: Datasets and Foundation Models for Landsat Imagery</p>
+        <p class="pub-authors">Adam J. Stewart, Nils Lehmann, Isaac A. Corley, Yi Wang, <strong>Yi-Chia Chang</strong>, Nassim Ait Ali Braham, Shradha Sehgal, Caleb Robinson, Arindam Banerjee</p>
+        <div class="pub-links">
+          <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/bbf7ee04e2aefec136ecf60e346c2e61-Abstract-Datasets_and_Benchmarks.html" target="_blank">[paper]</a>
+          <a href="https://github.com/torchgeo/ssl4eo-l" target="_blank">[code]</a>
+          <a href="https://huggingface.co/datasets/torchgeo/ssl4eo_l/tree/main" target="_blank">[dataset]</a>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-meta">
+          <span class="pub-venue">International Journal of Infectious Diseases · 2021</span>
+        </div>
+        <p class="pub-title">Risk Assessment for COVID-19 Pandemic in Taiwan</p>
+        <p class="pub-authors">Shu-Wan Jian, Chien-Tse Kao, <strong>Yi-Chia Chang</strong>, Pi-Fang Chen, Ding-Ping Liu</p>
+        <div class="pub-links">
+          <a href="https://linkinghub.elsevier.com/retrieve/pii/S1201971221000540" target="_blank">[paper]</a>
+        </div>
+      </div>
+
+      <div class="pub-item pub-item-minor">
+        <div class="pub-meta">
+          <span class="pub-venue">AGU Fall Meeting · 2022</span>
+        </div>
+        <p class="pub-title">Leveraging Novel Agricultural Technologies to Combat Climate-Induced Basin-Wide Water Availability Alterations in the Maipo River Basin</p>
+        <p class="pub-authors">Anav Vora, Michael Bianchini, <strong>Yi-Chia Chang</strong>, Ximing Cai</p>
+        <div class="pub-links">
+          <a href="https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1195831" target="_blank">[abstract]</a>
+        </div>
+      </div>
+
+      <div class="pub-item pub-item-minor">
+        <div class="pub-meta">
+          <span class="pub-venue">EGU General Assembly · 2018</span>
+        </div>
+        <p class="pub-title">A Deep Learning Approach to Downscaling Precipitation and Temperature over Myanmar</p>
+        <p class="pub-authors"><strong>Yi-Chia Chang</strong>, Ralph Acierto, Tomoaki Itaya, Akiyuki Kawasaki, Ching-Pin Tung</p>
+        <div class="pub-links">
+          <a href="https://ui.adsabs.harvard.edu/abs/2018EGUGA..20.4120C/abstract" target="_blank">[abstract]</a>
+        </div>
+      </div>
+
+    </div><!-- end pub-list -->
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 Yi-Chia Chang · yichia3 [at] illinois [dot] edu</span>
+    <div class="footer-links">
+      <a href="https://github.com/yichiac" target="_blank">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=nOtQ_JwAAAAJ&hl=en" target="_blank">Scholar</a>
+      <a href="https://linkedin.com/in/yichiac" target="_blank">LinkedIn</a>
     </div>
-</div>
-
-<div class="row w-100">
-    <div class="col w-100">
-        <div class="row w-100">
-            <div class="col w-100">
-                <h3 class="row  w-100 section-title main_color"> News </h3>
-            </div>
-        </div>
-        <div class="news row w-100">
-            <div class="col w-100">
-                <div class="news-item row w-100">
-                    <div class="section-1 w-100">
-                        <span>
-                            Invited talk: Geospatial AI Software Ecosystem, CS 598 Geospatial AI, University of Illinois <a href="https://mediaspace.illinois.edu/media/t/1_z81813yf">[video]</a>
-                        </span>
-                        <span class="text-muted news-date">
-                            January, 2026
-                        </span>
-                    </div>
-                </div>
-                <div class="news-item row w-100">
-                    <div class="section-1 w-100">
-                        <span>
-                            Accepted paper to Environmental Research Letters. <a href="https://iopscience.iop.org/article/10.1088/1748-9326/ae00df">[paper]</a>
-                        </span>
-                        <span class="text-muted news-date">
-                            September, 2025
-                        </span>
-                    </div>
-                </div>
-                <div class="news-item row w-100">
-                    <div class="section-1 w-100">
-                        <span>
-                            My paper is featured by National Center for Supercomputing Applications (NCSA): <a href="https://www.ncsa.illinois.edu/mapping-the-earths-crops/">Mapping the Earth’s Crops</a>.
-                        </span>
-                        <span class="text-muted news-date">
-                            March, 2025
-                        </span>
-                    </div>
-                </div>
-                <div class="news-item row w-100">
-                    <div class="section-1 w-100">
-                        <span>
-                            I passed Preliminary Exam!
-                        </span>
-                        <span class="text-muted news-date">
-                            March, 2025
-                        </span>
-                    </div>
-                </div>
-                <div class="news-item row w-100">
-                    <div class="section-1 w-100">
-                        <span>
-                            Accepted paper at IEEE IGARSS 2025!
-                        </span>
-                        <span class="text-muted news-date">
-                            March, 2025
-                        </span>
-                    </div>
-                </div>
-                <div class="news-item row w-100">
-                    <div class="section-1 w-100">
-                        <span>
-                            I presented SSL4EO-L at NeurIPS 2023.
-                        </span>
-                        <span class="text-muted news-date">
-                            December, 2023
-                        </span>
-                    </div>
-                </div>
-                <div class="news-item row w-100">
-                    <div class="section-1 w-100">
-                        <span>
-                            Accepted paper at NeurIPS D&B 2023!
-                        </span>
-                        <span class="text-muted news-date">
-                            September, 2023
-                        </span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<br>
-<div class="row w-100">
-    <div class="col w-100">
-        <div class="row w-100">
-            <div class="col w-100">
-                <h3 class="row  w-100 section-title main_color"> Publications </h3>
-            </div>
-        </div>
+  </div>
+</footer>
 
 
-<div class="publications row w-100">
-    <div class="col w-100">
-        <div class="publication row  w-100">
-            <div class="section-1 w-100">
-                <span>
-                    The consequences of trade for agricultural water use: evidence from subnational trade flows
-                </span>
-                <span class="text-muted publication-name">
-                    Environmental Research Letters, 2025
-                </span>
-            </div>
-            <div class="section-2 text-muted w-100">
-                <span>
-                    Hari Dave, Anav Vora, <b>Yi-Chia Chang</b>, Megan Konar and Ximing Cai
-                </span>
-            </div>
-            <div class="section-3  w-100">
-                <a class="main_color text-decoration-none rounded" href="https://iopscience.iop.org/article/10.1088/1748-9326/ae00df" target="_blank">
-                    [paper]
-                </a>
-                <a class="main_color text-decoration-none rounded" href="https://github.com/yichiac/trade-ag-water" target="_blank">
-                    [code]
-                </a>
-                <a class="main_color text-decoration-none rounded" href="https://zenodo.org/records/16232553" target="_blank">
-                    [dataset]
-                </a>
-            </div>
-        </div>
-        <div class="publication row  w-100">
-            <div class="section-1 w-100">
-                <span>
-                    On the Generalizability of Foundation Models for Crop Type Mapping
-                </span>
-                <span class="text-muted publication-name">
-                    IEEE International Geoscience and Remote Sensing Symposium (IGARSS), 2025
-                </span>
-            </div>
-            <div class="section-2 text-muted w-100">
-                <span>
-                    <b>Yi-Chia Chang</b>, Adam J. Stewart, Favyen Bastani, Piper Wolters, Shreya Kannan, George R. Huber, Jingtong Wang, Arindam Banerjee
-                </span>
-            </div>
-            <div class="section-3  w-100">
-                <a class="main_color text-decoration-none rounded" href="https://ieeexplore.ieee.org/document/11242260" target="_blank">
-                    [paper]
-                </a>
-                <a class="main_color text-decoration-none rounded" href="https://github.com/yichiac/crop-type-transfer-learning" target="_blank">
-                    [code]
-                </a>
-                <a class="main_color text-decoration-none rounded" href="https://huggingface.co/datasets/torchgeo/harmonized_global_crops" target="_blank">
-                    [dataset]
-                </a>
-            </div>
-        </div>
-        <div class="publication row  w-100">
-            <div class="section-1 w-100">
-                <span>
-                    SSL4EO-L: Datasets and Foundation Models for Landsat Imagery
-                </span>
-                <span class="text-muted publication-name">
-                    NeurIPS Datasets and Benchmarks Track, 2023
-                </span>
-            </div>
-            <div class="section-2 text-muted w-100">
-                <span>
-                    Adam J. Stewart, Nils Lehmann, Isaac A Corley, Yi Wang, <b>Yi-Chia Chang</b>, Nassim Ait Ali Braham, Shradha Sehgal, Caleb Robinson, Arindam Banerjee
-                </span>
-            </div>
-            <div class="section-3  w-100">
-                <a class="main_color text-decoration-none rounded" href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/bbf7ee04e2aefec136ecf60e346c2e61-Abstract-Datasets_and_Benchmarks.html" target="_blank">
-                    [paper]
-                </a>
-                <a class="main_color text-decoration-none rounded" href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/bbf7ee04e2aefec136ecf60e346c2e61-Abstract-Datasets_and_Benchmarks.html" target="_blank">
-                    [code]
-                </a>
-                <a class="main_color text-decoration-none rounded" href="https://huggingface.co/datasets/torchgeo/ssl4eo_l/tree/main" target="_blank">
-                    [dataset]
-                </a>
-            </div>
-        </div>
-        <div class="publication row  w-100">
-            <div class="section-1 w-100">
-                <span>
-                    Leveraging Novel Agricultural Technologies to Combat Climate-Induced Basin-Wide Water Availability Alterations in the Maipo River Basin.
-                </span>
-                <span class="text-muted publication-name">
-                    AGU Fall Meeting, 2022
-                </span>
-            </div>
-            <div class="section-2 text-muted w-100">
-                <span>
-                    Anav Vora, Michael Bianchini, <b>Yi-Chia Chang</b>, Ximing Cai
-                </span>
-            </div>
-            <div class="section-3  w-100">
-                <a class="main_color text-decoration-none rounded" href="https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1195831" target="_blank">
-                    [abstract]
-                </a>
-            </div>
-        </div>
-        <div class="publication row  w-100">
-            <div class="section-1 w-100">
-                <span>
-                    Risk assessment for COVID-19 pandemic in Taiwan.
-                </span>
-                <span class="text-muted publication-name">
-                    International Journal of Infectious Diseases, 2021
-                </span>
-            </div>
-            <div class="section-2 text-muted w-100">
-                <span>
-                    Shu-Wan Jian, Chien-Tse Kao, <b>Yi-Chia Chang</b>, Pi-Fang Chen, Ding-Ping Liu
-                </span>
-            </div>
-            <div class="section-3  w-100">
-                <a class="main_color text-decoration-none rounded" href="https://linkinghub.elsevier.com/retrieve/pii/S1201971221000540" target="_blank">
-                    [paper]
-                </a>
-            </div>
-        </div>
-        <div class="publication row  w-100">
-            <div class="section-1 w-100">
-                <span>
-                    Sentiment analysis for flooding control in Wilmington City, North Carolina.
-                </span>
-                <span class="text-muted publication-name">
-                    AGU Fall Meeting, 2021
-                </span>
-            </div>
-            <div class="section-2 text-muted w-100">
-                <span>
-                    <b>Yi-Chia Chang</b>, Qiankun Zhao, Matthew Wang, Ximing Cai
-                </span>
-            </div>
-            <div class="section-3  w-100">
-                <a class="main_color text-decoration-none rounded" href="https://ui.adsabs.harvard.edu/abs/2021AGUFM.H42C..03C/abstract" target="_blank">
-                    [abstract]
-                </a>
-            </div>
-        </div>
-        <div class="publication row  w-100">
-            <div class="section-1 w-100">
-                <span>
-                    The Achievement of Shihmen Reservoir and its Catchments Management Project.
-                </span>
-                <span class="text-muted publication-name">
-                    3rd International Workshop on Sediment Bypass Tunnels, 2019
-                </span>
-            </div>
-            <div class="section-2 text-muted w-100">
-                <span>
-                    Wei-Che Tsai, <b>Yi-Chia Chang</b>, Shang-Wei Li, Bin-Ru Tsai
-                </span>
-            </div>
-            <div class="section-3  w-100">
-                <a class="main_color text-decoration-none rounded" href="https://scholars.lib.ntu.edu.tw/entities/publication/e0083ff2-96e6-43cf-be37-571a9bc6f0c8" target="_blank">
-                    [paper]
-                </a>
-            </div>
-        </div>
-    </div>
-
-</div>
-</div>
-</div>
-
-
-<footer class="mt-auto d-flex justify-content-center text-muted small secondary_font">
-    <span class="text-muted">Copyright (c) 2026, Yi-Chia Chang,
-        <a class="text-muted" href="https://github.com/hadisinaee/avicenna" target="_blank"> created by Avicenna
-            (MIT)</a>
-    </span>
-</footer><script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
-    crossorigin="anonymous"></script>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.28.0/feather.min.js"></script>
-<script>
-    feather.replace()
-</script></body>
+<script src="/js/main.js"></script>
+</body>
 </html>
