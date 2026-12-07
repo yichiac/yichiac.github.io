@@ -535,10 +535,6 @@ section {
   border-bottom: none;
 }
 
-.pub-item-minor {
-  opacity: 0.75;
-}
-
 .pub-meta {
   margin-bottom: 4px;
 }
