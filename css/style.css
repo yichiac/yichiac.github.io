@@ -19,6 +19,40 @@
   --max-w:         860px;
   --shadow-card:   0 1px 3px rgba(0,0,0,0.07), 0 1px 2px rgba(0,0,0,0.04);
   --shadow-hover:  0 4px 16px rgba(0,0,0,0.09);
+  --on-accent:     #ffffff;
+  --header-bg:     rgba(255, 255, 255, 0.92);
+  --thumb-bg:      #eef0f3;
+  --border-strong: #d1d5db;
+  --badge-green-bg:     #f0fdf4;
+  --badge-green-border: #bbf7d0;
+  --badge-green-text:   #15803d;
+  --badge-blue-bg:      #eff6ff;
+  --badge-blue-border:  #bfdbfe;
+  --badge-blue-text:    #1d4ed8;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --accent:        #f87171;
+  --accent-hover:  #fca5a5;
+  --bg:            #0f1115;
+  --surface:       #171a21;
+  --text:          #e5e7eb;
+  --text-muted:    #9ca3af;
+  --border:        #2a2f3a;
+  --shadow-card:   0 1px 3px rgba(0,0,0,0.4), 0 1px 2px rgba(0,0,0,0.3);
+  --shadow-hover:  0 4px 16px rgba(0,0,0,0.5);
+  --on-accent:     #0f1115;
+  --header-bg:     rgba(15, 17, 21, 0.88);
+  --thumb-bg:      #1f232b;
+  --border-strong: #3b4250;
+  --badge-green-bg:     rgba(34, 197, 94, 0.12);
+  --badge-green-border: rgba(34, 197, 94, 0.35);
+  --badge-green-text:   #4ade80;
+  --badge-blue-bg:      rgba(59, 130, 246, 0.12);
+  --badge-blue-border:  rgba(59, 130, 246, 0.35);
+  --badge-blue-text:    #93c5fd;
+  color-scheme: dark;
 }
 
 html {
@@ -67,7 +101,7 @@ ul {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--header-bg);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
@@ -82,7 +116,7 @@ ul {
 .nav-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   height: 56px;
 }
 
@@ -115,6 +149,40 @@ ul {
 .nav-links a:hover {
   color: var(--text);
   text-decoration: none;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+
+.theme-toggle:hover {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* sun is filled in bright mode, outlined in dark mode */
+[data-theme="light"] .theme-toggle svg circle {
+  fill: currentColor;
 }
 
 .nav-resume {
@@ -165,9 +233,9 @@ ul {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  background: #f0fdf4;
-  border: 1px solid #bbf7d0;
-  color: #15803d;
+  background: var(--badge-green-bg);
+  border: 1px solid var(--badge-green-border);
+  color: var(--badge-green-text);
   font-size: 0.78rem;
   font-weight: 500;
   padding: 3px 11px;
@@ -266,14 +334,14 @@ h1 {
 
 .btn-primary {
   background: var(--accent);
-  color: white;
+  color: var(--on-accent);
   border: 1px solid var(--accent);
 }
 
 .btn-primary:hover {
   background: var(--accent-hover);
   border-color: var(--accent-hover);
-  color: white;
+  color: var(--on-accent);
   text-decoration: none;
 }
 
@@ -285,7 +353,7 @@ h1 {
 
 .btn-outline:hover {
   background: var(--surface);
-  border-color: #d1d5db;
+  border-color: var(--border-strong);
   color: var(--text);
   text-decoration: none;
 }
@@ -435,7 +503,7 @@ section {
   aspect-ratio: 16 / 10;
   border-radius: 6px;
   overflow: hidden;
-  background: #eef0f3;
+  background: var(--thumb-bg);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -503,9 +571,9 @@ section {
 .project-badge {
   font-size: 0.68rem;
   font-weight: 500;
-  background: #eff6ff;
-  color: #1d4ed8;
-  border: 1px solid #bfdbfe;
+  background: var(--badge-blue-bg);
+  color: var(--badge-blue-text);
+  border: 1px solid var(--badge-blue-border);
   border-radius: 100px;
   padding: 1px 7px;
   letter-spacing: 0.01em;
@@ -685,10 +753,6 @@ footer span {
 
   .nav-links {
     gap: 16px;
-  }
-
-  .nav-links a:not(.nav-resume) {
-    display: none;
   }
 
   #about {

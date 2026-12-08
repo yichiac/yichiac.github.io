@@ -4,8 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Yi-Chia Chang — ML Engineer & Researcher. PhD candidate at UIUC specializing in geospatial AI and foundation models. Open to MLE & SWE roles.">
-  <title>Yi-Chia Chang</title>
-  <link rel="icon" href="/favicon.ico">
+  <script>
+    // Apply saved theme before paint (default: dark)
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');
+  </script>
+  <title>yichia chang</title>
+  <link rel="icon" href="data:,">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +20,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/style.css?v=2">
 </head>
 <body>
 
@@ -25,16 +29,19 @@
      ============================================================ -->
 <header id="site-header">
   <div class="container nav-inner">
-    <a href="/" class="logo">Yi-Chia Chang</a>
     <nav class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#publications">Publications</a>
-      <a href="#skills">Skills</a>
+      <a href="#about">about</a>
+      <a href="#projects">projects</a>
+      <a href="#publications">publications</a>
+      <a href="#skills">skills</a>
       <!-- Uncomment when you add cv.pdf to the folder:
       <a href="cv.pdf" class="nav-resume" target="_blank">Resume ↗</a>
       -->
     </nav>
   </div>
+  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle bright mode" title="Toggle bright mode">
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+  </button>
 </header>
 
 <!-- ============================================================
@@ -381,6 +388,6 @@
 </footer>
 
 
-<script src="/js/main.js"></script>
+<script src="/js/main.js?v=2"></script>
 </body>
 </html>
